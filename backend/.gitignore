@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+build/
+dist/
+*.egg-info/
+data/faiss/index.faiss
+data/faiss/metadata.json
+.ipynb_checkpoints/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.DS_Store

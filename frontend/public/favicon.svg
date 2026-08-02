@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Semantic Image Search</title>
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="57" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="17" fill="#0f172a"/>
+  <rect x="7" y="7" width="50" height="50" rx="13" fill="url(#bg)"/>
+  <path d="M20 20h18a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V24a4 4 0 0 1 4-4Z" fill="#0f172a" opacity=".92"/>
+  <circle cx="28" cy="28" r="5" fill="#93c5fd"/>
+  <path d="m18 37 7-7 5 5 4-4 6 6H18Z" fill="#c4b5fd"/>
+  <path d="m39 39 8 8" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="34" cy="34" r="10" fill="none" stroke="#0f172a" stroke-width="4"/>
+</svg>

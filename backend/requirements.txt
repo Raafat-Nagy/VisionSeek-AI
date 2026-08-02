@@ -1,0 +1,16 @@
+torch
+transformers
+sentencepiece
+faiss-cpu
+numpy
+pillow
+matplotlib
+tqdm
+pydantic
+pydantic-settings
+fastapi[standard]
+uvicorn[standard]
+python-multipart
+protobuf
+bing-image-downloader
+pytest
